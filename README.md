@@ -1,3 +1,1 @@
-# CSA0713 – Computer Networks
-
-Course materials and lab tasks.
+# CSA0713_COMPUTER-NETWORK-

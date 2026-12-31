@@ -1,0 +1,3 @@
+payload only : 12.000 us
+on the wire  : 1538 bytes = 12.304 us
+max TCP goodput (MSS 1460): 949.3 Mbps

@@ -1,0 +1,9 @@
+delay  20 ms  loss 0%  throughput  94.90 Mbps  100 MB file     8.4 s
+delay  20 ms  loss 1%  throughput   7.12 Mbps  100 MB file   112.3 s
+delay  20 ms  loss 3%  throughput   4.11 Mbps  100 MB file   194.5 s
+delay  80 ms  loss 0%  throughput  26.21 Mbps  100 MB file    30.5 s
+delay  80 ms  loss 1%  throughput   1.78 Mbps  100 MB file   449.1 s
+delay  80 ms  loss 3%  throughput   1.03 Mbps  100 MB file   777.9 s
+delay 150 ms  loss 0%  throughput  13.98 Mbps  100 MB file    57.2 s
+delay 150 ms  loss 1%  throughput   0.95 Mbps  100 MB file   842.1 s
+delay 150 ms  loss 3%  throughput   0.55 Mbps  100 MB file  1458.6 s
