@@ -1,2 +1,0 @@
-packet loss 20.0 %
-average RTT 5.00 ms

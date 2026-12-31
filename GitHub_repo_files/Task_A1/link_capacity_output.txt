@@ -1,3 +1,0 @@
-40 systems: active=28, offered load=84 Mbps, minimum link=120 Mbps, utilisation on 100 Mbps=84%, on 1 Gbps=8.4%
-60 systems: active=42, offered load=126 Mbps, minimum link=180 Mbps, utilisation on 100 Mbps=126%, on 1 Gbps=12.6%
-Hub: 100 Mbps / 28 systems = 3.57 Mbps each
